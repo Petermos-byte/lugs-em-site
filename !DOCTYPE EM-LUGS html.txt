@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUGS - Laboratoire Universel de Guérisons Spirituelles EBALE-MBONGE</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background-color: #ffffff;
+      color: #003366;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(0, 0, 80, 0.5), rgba(0, 0, 80, 0.5)),
+                  url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    nav {
+      background-color: #87ceeb;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 10px 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px 15%;
+    }
+
+    h2 {
+      color: #005fa3;
+      border-bottom: 2px solid #87ceeb;
+      padding-bottom: 5px;
+    }
+
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #87ceeb;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .btn:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Laboratoire Universel de Guérisons Spirituelles EBALE-MBONGE</h1>
+    <p>Centre de Parapsychologie Appliquée et de Médecine Psychosomatique — Depuis 1979</p>
+    <a href="#contact" class="btn">Demander une prière</a>
+  </header>
+
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="#services">Nos services</a>
+    <a href="#cadre">Cadre légal</a>
+    <a href="#real">Découvertes</a>
+    <a href="#centres">Nos centres</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="accueil">
+    <h2>Bienvenue au Laboratoire Universel de Guérisons Spirituelles</h2>
+    <p>Fondé en 1979 par <strong>Papa EBALE-MBONGE</strong>, le Laboratoire Universel de Guérisons Spirituelles (LUGS) est un Centre de Parapsychologie Appliquée et de Médecine Psychosomatique. Sa mission est d’offrir à tous les peuples du monde les Puissances et Méthodes de Guérison Spirituelle dont il est dépositaire. Tous les soins sont <strong>gratuits</strong> et fondés sur la foi, la paix intérieure et la compassion.</p>
+  </section>
+
+  <section id="apropos">
+    <h2>À propos</h2>
+    <p>Le LUGS œuvre pour la santé totale de l’être humain — corps, âme et esprit. Il s’inspire d’une approche holistique fondée sur la foi, la connaissance spirituelle et la médecine psychosomatique.</p>
+    <h3>Mission</h3>
+    <ul>
+      <li>Promouvoir la guérison spirituelle par la prière et les enseignements.</li>
+      <li>Offrir des soins préventifs et curatifs selon la Parapsychologie appliquée.</li>
+      <li>Accompagner les familles et les individus vers la paix et la santé.</li>
+    </ul>
+    <p><strong>Valeurs :</strong> Foi – Amour – Service – Respect – Unité universelle</p>
+  </section>
+
+  <section id="services">
+    <h2>Nos services</h2>
+    <ul>
+      <li>Soins préventifs : enseignements, prières et rites spirituels.</li>
+      <li>Soins curatifs : guérisons spirituelles et médecine psychosomatique.</li>
+      <li>Soins mixtes : collaboration entre spiritualité et médecine moderne.</li>
+      <li>Urgences spéciales : accompagnement des cas réputés incurables.</li>
+    </ul>
+    <p>Tous les soins sont assurés par des équipes investies des Puissances EBALE-MBONGE : plus de 40 <em>Nganga-Nzambe</em>, 45 <em>Bakomi</em> et 35 <em>Basali</em>.</p>
+  </section>
+
+  <section id="cadre">
+    <h2>Cadre légal et reconnaissance</h2>
+    <h3>En RDC</h3>
+    <ul>
+      <li>Décision d’État n°27/CC/82 du 23 mars 1982.</li>
+      <li>Loi n°18/035 du 13 décembre 2018 sur la santé publique.</li>
+    </ul>
+    <h3>Au niveau international</h3>
+    <p>Conformité avec la Stratégie de l’OMS pour la Médecine Traditionnelle 2024–2030, reconnaissant la dimension spirituelle de la santé.</p>
+  </section>
+
+  <section id="real">
+    <h2>Réalisations et découvertes</h2>
+    <p>Le LUGS a découvert le <strong>Syndrome d’Agitations Permanentes (SAP)</strong>, identifié comme le facteur originel du SIDA (<em>MESAP</em>). Cette découverte a été présentée à l’OMS en 1986 et reconnue lors de la 39e Assemblée mondiale de la santé à Genève.</p>
+    <p>Les résultats ont été diffusés par l’Agence Congolaise d’Information, le journal <em>MWETI</em> de Brazzaville et l’Agence PANA.</p>
+  </section>
+
+  <section id="centres">
+    <h2>Nos centres</h2>
+    <h3>En RDC</h3>
+    <ul>
+      <li>Kinshasa – Siège principal (Binza-Ozone, Ngaliema)</li>
+      <li>Bikoro</li>
+      <li>Kisangani</li>
+    </ul>
+    <h3>À l’étranger</h3>
+    <ul>
+      <li>Brazzaville – République du Congo</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Adresse :</strong> Centre de Parapsychologie Appliquée et de Médecine Psychosomatique, Binza-Ozone, Kinshasa, RDC.</p>
+    <p><strong>Téléphone / WhatsApp :</strong> à insérer</p>
+    <p><strong>Email :</strong> à insérer</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Laboratoire Universel de Guérisons Spirituelles EBALE-MBONGE — Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
